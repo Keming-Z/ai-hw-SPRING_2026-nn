@@ -45,3 +45,9 @@ python3 test.py --data_source huggingface --model transformer
 python3 test.py --data_source huggingface --model cnn --augmentation rotation
 python3 test.py --data_source huggingface --model cnn --augmentation shift
 ```
+
+## 📄 Report
+
+The detailed analysis and results can be found here:
+
+👉 [REPORT.md](./REPORT.md)
